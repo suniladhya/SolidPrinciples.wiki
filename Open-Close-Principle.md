@@ -1,5 +1,5 @@
 ## Single Responsibility Principle
-### Every class in a project should only have a single responsibility. 
+_Every class in a project should only have a single responsibility._ 
 
 * A responsibility can be thought of a reason to change, so the class should have only one reason to change
 
