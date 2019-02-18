@@ -1,4 +1,5 @@
-# Every class in a project should only have a single responsibility. 
+## Single Responsibility Principle
+### Every class in a project should only have a single responsibility. 
 
 A responsibility can be thought of a reason to change, so the class should have only one reason to change
 
@@ -7,6 +8,8 @@ By following SRP, OOP design will become much more flexible and modular.
 But it is difficult to segregate the Single Responsibility.
 
 [Understanding the Class Design and Single Responsibility](https://www.quora.com/What-is-single-responsibility-principle-and-why-it-is-important-in-software-development)
+
+## Open Close Principle
 
 _Modification is NOT BUG FIXING, Rather addition of Features/ Change in Responsibility._
 
