@@ -5,9 +5,9 @@ A responsibility can be thought of a reason to change, so the class should have 
 
 By following SRP, OOP design will become much more flexible and modular.
 
-But it is difficult to segregate the Single Responsibility.
+But it is [difficult](https://www.quora.com/What-is-single-responsibility-principle-and-why-it-is-important-in-software-development)
+ to segregate the Single Responsibility.
 
-[Understanding the Class Design and Single Responsibility](https://www.quora.com/What-is-single-responsibility-principle-and-why-it-is-important-in-software-development)
 
 ## Open Close Principle
 
