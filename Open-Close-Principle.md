@@ -1,11 +1,11 @@
 ## Single Responsibility Principle
 ### Every class in a project should only have a single responsibility. 
 
-A responsibility can be thought of a reason to change, so the class should have only one reason to change
+* A responsibility can be thought of a reason to change, so the class should have only one reason to change
 
-By following SRP, OOP design will become much more flexible and modular.
+* By following SRP, OOP design will become much more flexible and modular.
 
-But it is [difficult](https://www.quora.com/What-is-single-responsibility-principle-and-why-it-is-important-in-software-development)
+* But it is [difficult](https://www.quora.com/What-is-single-responsibility-principle-and-why-it-is-important-in-software-development)
  to segregate the Single Responsibility.
 
 
@@ -13,25 +13,38 @@ But it is [difficult](https://www.quora.com/What-is-single-responsibility-princi
 
 _Modification is NOT BUG FIXING, Rather addition of Features/ Change in Responsibility._
 
-Adding New Features.
-A class should be open to Extension
-Close to Modification
+#### While adding New Features, A class should be open to Extension but close to Modification
 
 In the given example the switch case with enumeration is changed to Inheritance.
 
-Reason:
-Robust Test ability
-Not to disturb the Existing functionality while adding new functionality/features.
+_Reason:_
+* Robust Test ability.
+* Not to disturb the Existing functionality while adding new functionality/features.
 
-Advantage:
-Polymorphism
+_Advantage:_
+* Polymorphism
 
-Can be Achieved by:
-By Inheritance.
+_Can be Achieved by:_
+* Inheritance.
 e.g Marking the Method as Virtual
 
-Liskov Substitution Principle:
-The parent object should be able to replace the child object with polymorphism.
+## Liskov Substitution Principle:
 
+* The parent object should be able to replace the child object with polymorphism.
+
+_Can be Achieved by:_
+* Assigning child Instance to Parent class reference.
 ## Interface Segregation Principle
-* use
+
+* No client should be forced to depend on methods it does not use
+* When a new functionality needs to be provided without forcing the existing "Instances" to use the new Implementation.
+
+_Can be Achieved by:_
+* Create a new Interface and Inherit the existing base.
+* Use the new interface for having new functionality (_Using Methods_).
+* Create instance of new interface (_Implementation of new functionality_),
+** Use the instance to create new objects to take advantage of new implementation.
+
+**Note:** _It is good not to change / disturb the existing instances that are already in use_
+
+## Dependency Injection
