@@ -30,3 +30,5 @@ e.g Marking the Method as Virtual
 Liskov Substitution Principle:
 The parent object should be able to replace the child object with polymorphism.
 
+## Interface Segregation Principle
+* use
