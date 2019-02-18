@@ -47,4 +47,17 @@ _Can be Achieved by:_
 
 **Note:** _It is good not to change / disturb the existing instances that are already in use_
 
+` interface IRead:ICustomer
+    {
+        void read();
+    }`
+
+`public class Customer : ICustomer, IRead
+    { 
+     //Code goes Here
+    }`
+
+`IRead obj = new Customer();
+obj.Read()`
+
 ## Dependency Injection
