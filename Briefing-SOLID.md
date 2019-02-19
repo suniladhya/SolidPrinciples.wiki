@@ -60,4 +60,21 @@ _Can be Achieved by:_
 `IRead obj = new Customer();
 obj.Read()`
 
-## Dependency Injection
+## Dependency Inversion Principle
+* High Level module should depend on Abstraction
+  * Not on Low Level Module
+* _Here the caller Injects the Dependent class as per requirement_
+  * ```
+    ICustomer c =new GoldCustomer(new EventViewer());
+    public class GoldCustomer : Customer
+    {
+     public GoldCustomer(IErrorHandler errorHandler) : base(errorHandler)
+      {
+        
+      } 
+    }
+* Only refer to Abstraction. not to concrete class.
+
+* Other forms are 
+  * IOC
+  * Dependency Injection
