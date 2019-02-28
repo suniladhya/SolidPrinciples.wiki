@@ -34,6 +34,8 @@ e.g Marking the Method as Virtual
 
 _Can be Achieved by:_
 * Assigning child Instance to Parent class reference.
+
+_**Note:** A reference of a Interface/ Abstract class can hold the instance of underlying concrete class._
 ## Interface Segregation Principle
 
 * No client should be forced to depend on methods it does not use
