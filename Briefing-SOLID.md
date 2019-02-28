@@ -71,6 +71,11 @@ e.g Marking the Method as Virtual
 _Can be Achieved by:_
 * Assigning child Instance to Parent class reference.
 
+_Advantage:_
+* Whenever working in a Team there is a dependency among the Team members.
+When there is any critical dependency on a certain functionality is there, The progress may be hampered. Resulting in
+delay in delivery. Hence in such Situation Interfaces can be used. The Methods and the property will be used via interfaces. And a continuation in work can be achieved.
+
 _**Note:** A reference of a Interface/ Abstract class can hold the instance of underlying concrete class._
 ## Interface Segregation Principle
 
