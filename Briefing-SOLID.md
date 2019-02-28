@@ -11,7 +11,7 @@ _Every class in a project should only have a single responsibility._
 
 ## Open Close Principle
 
-_Modification is NOT BUG FIXING, Rather addition of Features/ Change in Responsibility._
+_[Modification](https://github.com/suniladhya/SolidPrinciples/blob/master/SolidPrinciples/SolidPrinciples/Customer.cs) is NOT BUG FIXING, Rather addition of Features/ Change in Responsibility._
 
 #### While adding New Features, A class should be open to Extension but close to Modification
 
@@ -27,6 +27,41 @@ _Advantage:_
 _Can be Achieved by:_
 * Inheritance.
 e.g Marking the Method as Virtual
+
+* Code snippet: 
+    ```
+    public virtual float CalculateDiscount()
+        {
+            Discount = 0;
+            try
+            {
+                /*
+                 *
+                 * Incasse Switch case is used, thee main problem is , when ever a new customer is added, A new case needs to be added.
+                 * Again the test cases needs to be re-written 
+                 * It leads to breaking the Open Close Principle.
+                 * Hence Switch case need to be replaced by Inheritance
+                 * 
+                 */
+                switch (type)
+                {
+                    case CustomerType.GoldCutomer:
+                        Discount = 30;
+                        break;
+                    case CustomerType.SilverCustomer:
+                        Discount = 20;
+                        break;
+                    case CustomerType.EnquiryCustomer:
+                        Discount = 5;
+                        break;
+                    default:
+                        Discount = 0;
+                        break;
+                }
+            }
+	}
+
+
 
 ## Liskov Substitution Principle:
 
