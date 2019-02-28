@@ -28,7 +28,7 @@ _Can be Achieved by:_
 * Inheritance.
 e.g Marking the Method as Virtual
 
-* Code snippet: 
+* Code Snippet: 
     ```
     public virtual float CalculateDiscount()
         {
@@ -90,18 +90,19 @@ _Can be Achieved by:_
 
 **Note:** _It is good not to change / disturb the existing instances that are already in use_
 
-` interface IRead:ICustomer
+* Code Snippet```
+    interface IRead:ICustomer
     {
         void read();
-    }`
+    }
 
-`public class Customer : ICustomer, IRead
+public class Customer : ICustomer, IRead
     { 
      //Code goes Here
-    }`
+    }
 
-`IRead obj = new Customer();
-obj.Read()`
+IRead obj = new Customer();
+obj.Read()
 
 ## Dependency Inversion Principle
 * High Level module should depend on Abstraction
