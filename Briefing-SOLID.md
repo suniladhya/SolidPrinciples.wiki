@@ -37,7 +37,8 @@ e.g Marking the Method as Virtual
             {
                 /*
                  *
-                 * Incasse Switch case is used, thee main problem is , when ever a new customer is added, A new case needs to be added.
+                 * Incasse Switch case is used, thee main problem is , 
+                 * when ever a new customer is added, A new case needs to be added.
                  * Again the test cases needs to be re-written 
                  * It leads to breaking the Open Close Principle.
                  * Hence Switch case need to be replaced by Inheritance
