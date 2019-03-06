@@ -64,7 +64,7 @@ e.g Marking the Method as Virtual
 
 
 
-## Liskov Substitution Principle:
+## Liskov [Substitution](https://stackify.com/solid-design-liskov-substitution-principle/) Principle:
 
 * The parent object should be able to replace the child object with polymorphism.
 
