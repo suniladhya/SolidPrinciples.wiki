@@ -1,6 +1,6 @@
 ## Single Responsibility Principle
 _Every class in a project should only have a single responsibility._ 
-
+* i.e, only required functionality, No logging and unnecessary stuff apart from business.
 * A responsibility can be thought of a reason to change, so the class should have only one reason to change
 
 * By following SRP, OOP design will become much more flexible and modular.
